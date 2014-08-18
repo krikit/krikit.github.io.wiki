@@ -1,6 +1,7 @@
 krikit's blog
 -------------
 
+* [2014-08-18 python multiprocessing](https://github.com/krikit/krikit.github.com/wiki/2014-08-18-python-multiprocessing)
 * [2014-08-12](2014-08-12)
 * [2014-07-24](2014-07-24)
 * [2014-07-23](2014-07-23)
