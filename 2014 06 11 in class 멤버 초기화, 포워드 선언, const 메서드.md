@@ -53,7 +53,7 @@ class MyClass {
   int get_num() const;
  private:
   int num;
-  mutable int cnt;    // mutalbe 멤버
+  mutable int cnt;    // mutable 멤버
 };
 
 int MyClass::get_num() const {
