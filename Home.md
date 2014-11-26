@@ -1,17 +1,29 @@
 krikit's blog
 -------------
 
-* [2014-11-06](2014-11-06)
-* [2014-10-28](2014-10-28)
-* [2014-10-24](2014-10-24)
-* [2014-10-21](2014-10-21)
-* [2014-10-20](2014-10-20)
-* [2014-10-14](2014-10-14)
+* [2014-11-06 static assert](https://github.com/krikit/krikit.github.com/wiki/2014-11-06-static-assert)
+
+* [2014-10-28 async, packaged_task, promise](https://github.com/krikit/krikit.github.com/wiki/2014-10-28-async,-packaged_task,-promise)
+
+* [2014-10-24 mutex 클래스, lock 클래스](https://github.com/krikit/krikit.github.com/wiki/2014-10-24-mutex-%ED%81%B4%EB%9E%98%EC%8A%A4,-lock-%ED%81%B4%EB%9E%98%EC%8A%A4)
+
+* [2014-10-21 스레드, 스레드 로컬 저장소](https://github.com/krikit/krikit.github.com/wiki/2014-10-21-%EC%8A%A4%EB%A0%88%EB%93%9C,-%EC%8A%A4%EB%A0%88%EB%93%9C-%EB%A1%9C%EC%BB%AC-%EC%A0%80%EC%9E%A5%EC%86%8C)
+
+* [2014-10-20 atomic](https://github.com/krikit/krikit.github.com/wiki/2014-10-20-atomic)
+
+* [2014-10-14 스마트 포인터](https://github.com/krikit/krikit.github.com/wiki/2014-10-14-%EC%8A%A4%EB%A7%88%ED%8A%B8-%ED%8F%AC%EC%9D%B8%ED%84%B0)
+
+* [2014-08-19 스트림 반복자, 삽입 반복자, 이동 반복자](https://github.com/krikit/krikit.github.com/wiki/2014-08-19-%EC%8A%A4%ED%8A%B8%EB%A6%BC-%EB%B0%98%EB%B3%B5%EC%9E%90,-%EC%82%BD%EC%9E%85-%EB%B0%98%EB%B3%B5%EC%9E%90,-%EC%9D%B4%EB%8F%99-%EB%B0%98%EB%B3%B5%EC%9E%90)
+
 * [2014-08-18 python multiprocessing](https://github.com/krikit/krikit.github.com/wiki/2014-08-18-python-multiprocessing)
-* [2014-08-12](2014-08-12)
-* [2014-07-24](2014-07-24)
-* [2014-07-23](2014-07-23)
-* [2014-07-22](2014-07-22)
+
+* [2014-08-12 튜플](https://github.com/krikit/krikit.github.com/wiki/2014-08-12-%ED%8A%9C%ED%94%8C)
+
+* [2014-07-24 iostream을 이용할 때 문자열 포맷팅](https://github.com/krikit/krikit.github.com/wiki/2014-07-24-iostream%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%A0-%EB%95%8C-%EB%AC%B8%EC%9E%90%EC%97%B4-%ED%8F%AC%EB%A7%B7%ED%8C%85)
+
+* [2014-07-23 정규식](https://github.com/krikit/krikit.github.com/wiki/2014-07-23-%EC%A0%95%EA%B7%9C%EC%8B%9D)
+
+* [2014-07-22 숫자와 문자열 간 상호 변환, 로우 문자열 리터럴](https://github.com/krikit/krikit.github.com/wiki/2014-07-22-%EC%88%AB%EC%9E%90%EC%99%80-%EB%AC%B8%EC%9E%90%EC%97%B4-%EA%B0%84-%EC%83%81%ED%98%B8-%EB%B3%80%ED%99%98,-%EB%A1%9C%EC%9A%B0-%EB%AC%B8%EC%9E%90%EC%97%B4-%EB%A6%AC%ED%84%B0%EB%9F%B4)
 
 * [2014-07-14 패키지 배포와 버전 관리에 관하여](https://github.com/krikit/krikit.github.com/wiki/2014-07-14-%ED%8C%A8%ED%82%A4%EC%A7%80-%EB%B0%B0%ED%8F%AC%EC%99%80-%EB%B2%84%EC%A0%84-%EA%B4%80%EB%A6%AC%EC%97%90-%EA%B4%80%ED%95%98%EC%97%AC)
 
