@@ -33,4 +33,4 @@ krikit's blog
 * [2014-06-04](2014-06-04)
 * [2014-05-27](2014-05-27)
 * [2014-05-26](2014-05-26)
-* [2014-05-19](2014-05-19)
+* [2014-05-19 iterator for 문, array, unique_ptr, nullptr](2014-05-19 for 문, array, unique_ptr, nullptr)
