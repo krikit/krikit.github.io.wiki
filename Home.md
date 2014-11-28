@@ -1,6 +1,8 @@
 krikit's blog
 -------------
 
+* [2014-11-28 git, svn 저장소 위치 및 사용자 변경](https://github.com/krikit/krikit.github.com/wiki/2014-11-28-git,-svn-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%9C%84%EC%B9%98-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B3%80%EA%B2%BD)
+
 * [2014-11-06 static assert](https://github.com/krikit/krikit.github.com/wiki/2014-11-06-static-assert)
 
 * [2014-10-28 async, packaged_task, promise](https://github.com/krikit/krikit.github.com/wiki/2014-10-28-async,-packaged_task,-promise)
