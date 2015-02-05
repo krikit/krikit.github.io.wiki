@@ -1,6 +1,8 @@
 krikit's blog
 -------------
 
+* [2015-02-05 python을 이용해 간단히 웹서버 실행](https://github.com/krikit/krikit.github.com/wiki/2015-02-05-python%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%B4-%EA%B0%84%EB%8B%A8%ED%9E%88-%EC%9B%B9%EC%84%9C%EB%B2%84-%EC%8B%A4%ED%96%89)
+
 * [2015-01-15 boost::noncopyable](https://github.com/krikit/krikit.github.com/wiki/2015-01-15-boost::noncopyable)
 
 * [2014-11-28 git, svn 저장소 위치 및 사용자 변경](https://github.com/krikit/krikit.github.com/wiki/2014-11-28-git,-svn-%EC%A0%80%EC%9E%A5%EC%86%8C-%EC%9C%84%EC%B9%98-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B3%80%EA%B2%BD)
