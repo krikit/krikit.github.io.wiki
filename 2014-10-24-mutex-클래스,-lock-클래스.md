@@ -27,8 +27,8 @@ std::mutex mut1;
 std::mutex mut2;
 
 void do_something() {
-  std::unique_lock<std::mutex> lock1<mut1, std::defer_lock_t());
-  std::unique_lock<std::mutex> lock2<mut2, std::defer_lock_t());
+  std::unique_lock<std::mutex> lock1(mut1, std::defer_lock_t());
+  std::unique_lock<std::mutex> lock2(mut2, std::defer_lock_t());
 
   lock(lock1, lock2);
   // 이후 코드에서는 모든 락을 점유하고 함수 리턴 시 해제됩니다.
