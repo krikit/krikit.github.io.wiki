@@ -1,6 +1,8 @@
 krikit's blog
 -------------
 
+* [2015-09-14 번 아웃](https://github.com/krikit/krikit.github.io/wiki/2015-09-14-%EB%B2%88-%EC%95%84%EC%9B%83)
+
 * [2015-03-19 vim 개발 환경](https://github.com/krikit/krikit.github.com/wiki/2015-03-19-vim-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 
 * [2015-03-17 ctypesgen과 create_string_buffer](https://github.com/krikit/krikit.github.com/wiki/2015-03-17-ctypesgen%EA%B3%BC-create_string_buffer)
