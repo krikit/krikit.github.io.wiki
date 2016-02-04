@@ -1,6 +1,8 @@
 krikit's blog
 -------------
 
+* [[2015-12-03 doc2vec tutorial]]
+
 * [[2015-11-19 word2vec tutorial]]
 
 * [2015-09-14 번 아웃](https://github.com/krikit/krikit.github.io/wiki/2015-09-14-%EB%B2%88-%EC%95%84%EC%9B%83)
